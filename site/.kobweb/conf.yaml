@@ -1,0 +1,14 @@
+site:
+  title: "FyatTravelTourBlog"
+
+server:
+  files:
+    dev:
+      contentRoot: "build/processedResources/js/main/public"
+      script: "build/kotlin-webpack/js/developmentExecutable/fyattraveltourblog.js"
+      api: "build/libs/fyattraveltourblog.jar"
+    prod:
+      script: "build/kotlin-webpack/js/productionExecutable/fyattraveltourblog.js"
+      siteRoot: ".kobweb/site"
+
+  port: 8080
